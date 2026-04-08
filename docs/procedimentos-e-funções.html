@@ -6,7 +6,7 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <title>Aula 5 Procedimentos e Funções | ADS - Pensamento Lógico Computacional - Ênfase em Python - 2026 - Anotações de aula</title>
   <meta name="description" content="Este livreto reúne anotações, reflexões e conteúdos desenvolvidos ao longo das aulas da disciplina Pensamento Computacional - Ênfase em Python, ministrada pelo Professor Miguél Suares. Elaborado com base em experiências práticas, referências acadêmicas e diretrizes atualizadas sobre o tema, o material busca fornecer uma visão crítica e aplicada sobre análise de dados nas organizações contemporâneas." />
-  <meta name="generator" content="bookdown 0.46.2 and GitBook 2.6.7" />
+  <meta name="generator" content="bookdown 0.45 and GitBook 2.6.7" />
 
   <meta property="og:title" content="Aula 5 Procedimentos e Funções | ADS - Pensamento Lógico Computacional - Ênfase em Python - 2026 - Anotações de aula" />
   <meta property="og:type" content="book" />
@@ -23,7 +23,7 @@
 <meta name="author" content="Professor Miguél Suares" />
 
 
-<meta name="date" content="2026-03-04" />
+<meta name="date" content="2026-04-08" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -31,7 +31,7 @@
   
   
 <link rel="prev" href="tipos-de-variáveis.html"/>
-<link rel="next" href="listas-e-dicionários.html"/>
+<link rel="next" href="variáveis-compostas-listas-e-dicionários.html"/>
 <script src="libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.4.6/dist/fuse.min.js"></script>
 <link href="libs/gitbook-2.6.7/css/style.css" rel="stylesheet" />
@@ -55,9 +55,8 @@
 
 
 <style type="text/css">
-html { -webkit-text-size-adjust: 100%; }
 pre > code.sourceCode { white-space: pre; position: relative; }
-pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span { line-height: 1.25; }
 pre > code.sourceCode > span:empty { height: 1.2em; }
 .sourceCode { overflow: visible; }
 code.sourceCode > span { color: inherit; text-decoration: inherit; }
@@ -67,7 +66,7 @@ div.sourceCode { overflow: auto; }
 }
 @media print {
 pre > code.sourceCode { white-space: pre-wrap; }
-pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+pre > code.sourceCode > span { display: inline-block; text-indent: -5em; padding-left: 5em; }
 }
 pre.numberSource code
   { counter-reset: source-line 0; }
@@ -166,7 +165,6 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 <li class="chapter" data-level="1" data-path="aula-inaugural.html"><a href="aula-inaugural.html"><i class="fa fa-check"></i><b>1</b> Aula Inaugural</a>
 <ul>
 <li class="chapter" data-level="1.1" data-path="aula-inaugural.html"><a href="aula-inaugural.html#come%C3%A7ando-a-programar"><i class="fa fa-check"></i><b>1.1</b> Começando a Programar:</a></li>
-<li class="chapter" data-level="1.2" data-path="aula-inaugural.html"><a href="aula-inaugural.html#exerc%C3%ADcios-de-introdu%C3%A7%C3%A3o-a-l%C3%B3gica-de-programa%C3%A7%C3%A3o"><i class="fa fa-check"></i><b>1.2</b> Exercícios de Introdução a Lógica de Programação</a></li>
 </ul></li>
 <li class="chapter" data-level="2" data-path="introdução-a-lógica-de-programação.html"><a href="introdução-a-lógica-de-programação.html"><i class="fa fa-check"></i><b>2</b> Introdução a Lógica de Programação</a>
 <ul>
@@ -218,37 +216,86 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
 <li class="chapter" data-level="2.7.4" data-path="introdução-a-lógica-de-programação.html"><a href="introdução-a-lógica-de-programação.html#exemplo-17"><i class="fa fa-check"></i><b>2.7.4</b> Exemplo-17:</a></li>
 <li class="chapter" data-level="2.7.5" data-path="introdução-a-lógica-de-programação.html"><a href="introdução-a-lógica-de-programação.html#ferramentas"><i class="fa fa-check"></i><b>2.7.5</b> Ferramentas:</a></li>
 </ul></li>
-<li class="chapter" data-level="2.8" data-path="introdução-a-lógica-de-programação.html"><a href="introdução-a-lógica-de-programação.html#exerc%C3%ADcios-de-estruturas-de-controle---repeti%C3%A7%C3%A3o-e-decis%C3%A3o"><i class="fa fa-check"></i><b>2.8</b> Exercícios de Estruturas de Controle - Repetição e Decisão</a></li>
+<li class="chapter" data-level="2.8" data-path="introdução-a-lógica-de-programação.html"><a href="introdução-a-lógica-de-programação.html#exerc%C3%ADcios-de-introdu%C3%A7%C3%A3o-a-l%C3%B3gica-de-programa%C3%A7%C3%A3o"><i class="fa fa-check"></i><b>2.8</b> Exercícios de Introdução a Lógica de Programação</a></li>
 </ul></li>
-<li class="chapter" data-level="3" data-path="estruturas-de-controle---repetição-e-decisão.html"><a href="estruturas-de-controle---repetição-e-decisão.html"><i class="fa fa-check"></i><b>3</b> Estruturas de Controle - Repetição e Decisão</a>
+<li class="chapter" data-level="3" data-path="estudo-detalhado-estruturas-de-repetição-e-estruturas-de-controle.html"><a href="estudo-detalhado-estruturas-de-repetição-e-estruturas-de-controle.html"><i class="fa fa-check"></i><b>3</b> Estudo Detalhado: Estruturas de Repetição e Estruturas de Controle</a>
 <ul>
-<li class="chapter" data-level="3.1" data-path="estruturas-de-controle---repetição-e-decisão.html"><a href="estruturas-de-controle---repetição-e-decisão.html#exerc%C3%ADcios-de-tipos-de-vari%C3%A1veis"><i class="fa fa-check"></i><b>3.1</b> Exercícios de Tipos de Variáveis</a></li>
+<li class="chapter" data-level="3.1" data-path="estudo-detalhado-estruturas-de-repetição-e-estruturas-de-controle.html"><a href="estudo-detalhado-estruturas-de-repetição-e-estruturas-de-controle.html#estruturas-de-repeti%C3%A7%C3%A3o"><i class="fa fa-check"></i><b>3.1</b> ESTRUTURAS DE REPETIÇÃO</a>
+<ul>
+<li class="chapter" data-level="3.1.1" data-path="estudo-detalhado-estruturas-de-repetição-e-estruturas-de-controle.html"><a href="estudo-detalhado-estruturas-de-repetição-e-estruturas-de-controle.html#o-la%C3%A7o-while-enquanto"><i class="fa fa-check"></i><b>3.1.1</b> O Laço WHILE (“enquanto”)</a></li>
+<li class="chapter" data-level="3.1.2" data-path="estudo-detalhado-estruturas-de-repetição-e-estruturas-de-controle.html"><a href="estudo-detalhado-estruturas-de-repetição-e-estruturas-de-controle.html#o-la%C3%A7o-for-para-cada"><i class="fa fa-check"></i><b>3.1.2</b> O Laço FOR (“para cada”)</a></li>
+</ul></li>
+<li class="chapter" data-level="3.2" data-path="estudo-detalhado-estruturas-de-repetição-e-estruturas-de-controle.html"><a href="estudo-detalhado-estruturas-de-repetição-e-estruturas-de-controle.html#estruturas-de-controle"><i class="fa fa-check"></i><b>3.2</b> ESTRUTURAS DE CONTROLE</a></li>
+<li class="chapter" data-level="3.3" data-path="estudo-detalhado-estruturas-de-repetição-e-estruturas-de-controle.html"><a href="estudo-detalhado-estruturas-de-repetição-e-estruturas-de-controle.html#exerc%C3%ADcios-de-estruturas-de-controle---repeti%C3%A7%C3%A3o-e-decis%C3%A3o"><i class="fa fa-check"></i><b>3.3</b> Exercícios de Estruturas de Controle - Repetição e Decisão</a></li>
+<li class="chapter" data-level="3.4" data-path="estudo-detalhado-estruturas-de-repetição-e-estruturas-de-controle.html"><a href="estudo-detalhado-estruturas-de-repetição-e-estruturas-de-controle.html#exerc%C3%ADcios-de-estruturas-de-repeit%C3%A7%C3%A3o"><i class="fa fa-check"></i><b>3.4</b> Exercícios de Estruturas de Repeitção:</a></li>
+<li class="chapter" data-level="3.5" data-path="estudo-detalhado-estruturas-de-repetição-e-estruturas-de-controle.html"><a href="estudo-detalhado-estruturas-de-repetição-e-estruturas-de-controle.html#exerc%C3%ADcios-de-estruturas-de-controle"><i class="fa fa-check"></i><b>3.5</b> Exercícios de Estruturas de Controle:</a></li>
 </ul></li>
 <li class="chapter" data-level="4" data-path="tipos-de-variáveis.html"><a href="tipos-de-variáveis.html"><i class="fa fa-check"></i><b>4</b> Tipos de Variáveis</a>
 <ul>
-<li class="chapter" data-level="4.1" data-path="tipos-de-variáveis.html"><a href="tipos-de-variáveis.html#exerc%C3%ADcios-de-procedimentos-e-fun%C3%A7%C3%B5es"><i class="fa fa-check"></i><b>4.1</b> Exercícios de Procedimentos e Funções</a></li>
+<li class="chapter" data-level="4.1" data-path="tipos-de-variáveis.html"><a href="tipos-de-variáveis.html#python---linguagem-fortemente-tipada-x-linguagem-fracamente-tipada"><i class="fa fa-check"></i><b>4.1</b> Python - Linguagem fortemente tipada x linguagem fracamente tipada</a>
+<ul>
+<li class="chapter" data-level="4.1.1" data-path="tipos-de-variáveis.html"><a href="tipos-de-variáveis.html#linguagens-fortemente-tipadas"><i class="fa fa-check"></i><b>4.1.1</b> Linguagens Fortemente Tipadas</a></li>
+<li class="chapter" data-level="4.1.2" data-path="tipos-de-variáveis.html"><a href="tipos-de-variáveis.html#caracter%C3%ADsticas"><i class="fa fa-check"></i><b>4.1.2</b> Características</a></li>
+<li class="chapter" data-level="4.1.3" data-path="tipos-de-variáveis.html"><a href="tipos-de-variáveis.html#linguagens-fracamente-tipadas"><i class="fa fa-check"></i><b>4.1.3</b> Linguagens Fracamente Tipadas</a></li>
+<li class="chapter" data-level="4.1.4" data-path="tipos-de-variáveis.html"><a href="tipos-de-variáveis.html#caracter%C3%ADsticas-1"><i class="fa fa-check"></i><b>4.1.4</b> Características</a></li>
+</ul></li>
+<li class="chapter" data-level="4.2" data-path="tipos-de-variáveis.html"><a href="tipos-de-variáveis.html#python---operadores-aritm%C3%A9ticos"><i class="fa fa-check"></i><b>4.2</b> Python - Operadores Aritméticos</a></li>
+<li class="chapter" data-level="4.3" data-path="tipos-de-variáveis.html"><a href="tipos-de-variáveis.html#python---operadores-relacionais-compara%C3%A7%C3%A3o"><i class="fa fa-check"></i><b>4.3</b> Python - Operadores Relacionais (Comparação)</a></li>
+<li class="chapter" data-level="4.4" data-path="tipos-de-variáveis.html"><a href="tipos-de-variáveis.html#python---operadores-l%C3%B3gicos"><i class="fa fa-check"></i><b>4.4</b> Python - Operadores Lógicos</a></li>
+<li class="chapter" data-level="4.5" data-path="tipos-de-variáveis.html"><a href="tipos-de-variáveis.html#python---operadores-de-atribui%C3%A7%C3%A3o"><i class="fa fa-check"></i><b>4.5</b> Python - Operadores de Atribuição</a></li>
+<li class="chapter" data-level="4.6" data-path="tipos-de-variáveis.html"><a href="tipos-de-variáveis.html#python---operadores-de-identidade"><i class="fa fa-check"></i><b>4.6</b> Python - Operadores de Identidade</a></li>
+<li class="chapter" data-level="4.7" data-path="tipos-de-variáveis.html"><a href="tipos-de-variáveis.html#python---operadores-de-associa%C3%A7%C3%A3o"><i class="fa fa-check"></i><b>4.7</b> Python - Operadores de Associação</a></li>
+<li class="chapter" data-level="4.8" data-path="tipos-de-variáveis.html"><a href="tipos-de-variáveis.html#python---converter-tipo-de-vari%C3%A1vel-type-casting"><i class="fa fa-check"></i><b>4.8</b> Python - “Converter” tipo de Variável (Type Casting)</a>
+<ul>
+<li class="chapter" data-level="4.8.1" data-path="tipos-de-variáveis.html"><a href="tipos-de-variáveis.html#convers%C3%A3o-para-inteiro-int"><i class="fa fa-check"></i><b>4.8.1</b> Conversão para Inteiro (int):</a></li>
+<li class="chapter" data-level="4.8.2" data-path="tipos-de-variáveis.html"><a href="tipos-de-variáveis.html#convers%C3%A3o-para-n%C3%BAmero-real-float"><i class="fa fa-check"></i><b>4.8.2</b> Conversão para número real (float):</a></li>
+<li class="chapter" data-level="4.8.3" data-path="tipos-de-variáveis.html"><a href="tipos-de-variáveis.html#convers%C3%A3o-para-cadeia-de-caracteres-string"><i class="fa fa-check"></i><b>4.8.3</b> Conversão para cadeia de caracteres (string):</a></li>
+<li class="chapter" data-level="4.8.4" data-path="tipos-de-variáveis.html"><a href="tipos-de-variáveis.html#exemplo-integrando-tudo"><i class="fa fa-check"></i><b>4.8.4</b> Exemplo integrando tudo:</a></li>
+</ul></li>
+<li class="chapter" data-level="4.9" data-path="tipos-de-variáveis.html"><a href="tipos-de-variáveis.html#exerc%C3%ADcios-de-tipos-de-vari%C3%A1veis"><i class="fa fa-check"></i><b>4.9</b> Exercícios de Tipos de Variáveis</a>
+<ul>
+<li class="chapter" data-level="4.9.1" data-path="tipos-de-variáveis.html"><a href="tipos-de-variáveis.html#exemplos"><i class="fa fa-check"></i><b>4.9.1</b> Exemplos:</a></li>
+<li class="chapter" data-level="4.9.2" data-path="tipos-de-variáveis.html"><a href="tipos-de-variáveis.html#exerc%C3%ADcios-propostos"><i class="fa fa-check"></i><b>4.9.2</b> Exercícios Propostos</a></li>
+</ul></li>
 </ul></li>
 <li class="chapter" data-level="5" data-path="procedimentos-e-funções.html"><a href="procedimentos-e-funções.html"><i class="fa fa-check"></i><b>5</b> Procedimentos e Funções</a>
 <ul>
-<li class="chapter" data-level="5.1" data-path="procedimentos-e-funções.html"><a href="procedimentos-e-funções.html#exerc%C3%ADcios-de-listas-e-dicion%C3%A1rios"><i class="fa fa-check"></i><b>5.1</b> Exercícios de Listas e Dicionários</a></li>
+<li class="chapter" data-level="5.0.1" data-path="procedimentos-e-funções.html"><a href="procedimentos-e-funções.html#cria%C3%A7%C3%A3o-e-chamada-de-fun%C3%A7%C3%B5es"><i class="fa fa-check"></i><b>5.0.1</b> Criação e Chamada de Funções</a></li>
+<li class="chapter" data-level="5.0.2" data-path="procedimentos-e-funções.html"><a href="procedimentos-e-funções.html#conceito-de-modulariza%C3%A7%C3%A3o-do-c%C3%B3digo"><i class="fa fa-check"></i><b>5.0.2</b> Conceito de Modularização do Código</a></li>
+<li class="chapter" data-level="5.0.3" data-path="procedimentos-e-funções.html"><a href="procedimentos-e-funções.html#passagem-de-par%C3%A2metros-e-valores-de-retorno"><i class="fa fa-check"></i><b>5.0.3</b> Passagem de Parâmetros e Valores de Retorno</a></li>
+<li class="chapter" data-level="5.1" data-path="procedimentos-e-funções.html"><a href="procedimentos-e-funções.html#exerc%C3%ADcios-de-procedimentos-e-fun%C3%A7%C3%B5es"><i class="fa fa-check"></i><b>5.1</b> Exercícios de Procedimentos e Funções</a></li>
 </ul></li>
-<li class="chapter" data-level="6" data-path="listas-e-dicionários.html"><a href="listas-e-dicionários.html"><i class="fa fa-check"></i><b>6</b> Listas e Dicionários</a>
+<li class="chapter" data-level="6" data-path="variáveis-compostas-listas-e-dicionários.html"><a href="variáveis-compostas-listas-e-dicionários.html"><i class="fa fa-check"></i><b>6</b> Variáveis compostas: Listas e Dicionários</a>
 <ul>
-<li class="chapter" data-level="6.1" data-path="listas-e-dicionários.html"><a href="listas-e-dicionários.html#exerc%C3%ADcios-de-entrada-e-sa%C3%ADda"><i class="fa fa-check"></i><b>6.1</b> Exercícios de Entrada e Saída</a></li>
+<li class="chapter" data-level="6.0.1" data-path="variáveis-compostas-listas-e-dicionários.html"><a href="variáveis-compostas-listas-e-dicionários.html#o-mundo-antes-do-python"><i class="fa fa-check"></i><b>6.0.1</b> O mundo antes do Python</a></li>
+<li class="chapter" data-level="6.0.2" data-path="variáveis-compostas-listas-e-dicionários.html"><a href="variáveis-compostas-listas-e-dicionários.html#listas-de-dados-lists-em-python"><i class="fa fa-check"></i><b>6.0.2</b> Listas de Dados (Lists) em Python</a></li>
+<li class="chapter" data-level="6.0.3" data-path="variáveis-compostas-listas-e-dicionários.html"><a href="variáveis-compostas-listas-e-dicionários.html#dicion%C3%A1rio-de-dados-em-python"><i class="fa fa-check"></i><b>6.0.3</b> Dicionário de Dados em Python</a></li>
+<li class="chapter" data-level="6.0.4" data-path="variáveis-compostas-listas-e-dicionários.html"><a href="variáveis-compostas-listas-e-dicionários.html#dados-tipo-tupla-em-python"><i class="fa fa-check"></i><b>6.0.4</b> Dados tipo TUPLA em Python</a></li>
+<li class="chapter" data-level="6.0.5" data-path="variáveis-compostas-listas-e-dicionários.html"><a href="variáveis-compostas-listas-e-dicionários.html#dados-tipo-conjuntos-set-em-python"><i class="fa fa-check"></i><b>6.0.5</b> Dados tipo Conjuntos (SET) em Python</a></li>
+<li class="chapter" data-level="6.0.6" data-path="variáveis-compostas-listas-e-dicionários.html"><a href="variáveis-compostas-listas-e-dicionários.html#dica-de-ouro-python-tutor"><i class="fa fa-check"></i><b>6.0.6</b> 4. Dica de Ouro: Python Tutor</a></li>
+<li class="chapter" data-level="6.1" data-path="variáveis-compostas-listas-e-dicionários.html"><a href="variáveis-compostas-listas-e-dicionários.html#exerc%C3%ADcios-de-listas-e-dicion%C3%A1rios"><i class="fa fa-check"></i><b>6.1</b> Exercícios de Listas e Dicionários</a>
+<ul>
+<li class="chapter" data-level="6.1.1" data-path="variáveis-compostas-listas-e-dicionários.html"><a href="variáveis-compostas-listas-e-dicionários.html#exerc%C3%ADcios-resolvidos"><i class="fa fa-check"></i><b>6.1.1</b> Exercícios Resolvidos</a></li>
+<li class="chapter" data-level="6.1.2" data-path="variáveis-compostas-listas-e-dicionários.html"><a href="variáveis-compostas-listas-e-dicionários.html#exerc%C3%ADcios"><i class="fa fa-check"></i><b>6.1.2</b> Exercícios</a></li>
+<li class="chapter" data-level="6.1.3" data-path="variáveis-compostas-listas-e-dicionários.html"><a href="variáveis-compostas-listas-e-dicionários.html#respostas-aos-exerc%C3%ADcios-propostos"><i class="fa fa-check"></i><b>6.1.3</b> Respostas aos Exercícios Propostos:</a></li>
+</ul></li>
 </ul></li>
 <li class="chapter" data-level="7" data-path="entrada-e-saída.html"><a href="entrada-e-saída.html"><i class="fa fa-check"></i><b>7</b> Entrada e Saída</a>
 <ul>
-<li class="chapter" data-level="7.1" data-path="entrada-e-saída.html"><a href="entrada-e-saída.html#exerc%C3%ADcios-de-depura%C3%A7%C3%A3o-e-teste-de-algorimos"><i class="fa fa-check"></i><b>7.1</b> Exercícios de Depuração e Teste de Algorimos</a></li>
+<li class="chapter" data-level="7.1" data-path="entrada-e-saída.html"><a href="entrada-e-saída.html#exerc%C3%ADcios-de-entrada-e-sa%C3%ADda"><i class="fa fa-check"></i><b>7.1</b> Exercícios de Entrada e Saída</a></li>
 </ul></li>
 <li class="chapter" data-level="8" data-path="depuração-e-teste-de-algorimos.html"><a href="depuração-e-teste-de-algorimos.html"><i class="fa fa-check"></i><b>8</b> Depuração e Teste de Algorimos</a>
 <ul>
-<li class="chapter" data-level="8.1" data-path="depuração-e-teste-de-algorimos.html"><a href="depuração-e-teste-de-algorimos.html#exerc%C3%ADcios-de-programa%C3%A7%C3%A3o-orientada-a-objetos---parte-1"><i class="fa fa-check"></i><b>8.1</b> Exercícios de Programação Orientada a Objetos - Parte 1</a></li>
+<li class="chapter" data-level="8.1" data-path="depuração-e-teste-de-algorimos.html"><a href="depuração-e-teste-de-algorimos.html#exerc%C3%ADcios-de-depura%C3%A7%C3%A3o-e-teste-de-algorimos"><i class="fa fa-check"></i><b>8.1</b> Exercícios de Depuração e Teste de Algorimos</a></li>
 </ul></li>
 <li class="chapter" data-level="9" data-path="programação-orientada-a-objetos---parte-1.html"><a href="programação-orientada-a-objetos---parte-1.html"><i class="fa fa-check"></i><b>9</b> Programação Orientada a Objetos - Parte 1</a>
 <ul>
-<li class="chapter" data-level="9.1" data-path="programação-orientada-a-objetos---parte-1.html"><a href="programação-orientada-a-objetos---parte-1.html#exerc%C3%ADcios-de-programa%C3%A7%C3%A3o-orientada-a-objetos---parte-2"><i class="fa fa-check"></i><b>9.1</b> Exercícios de Programação Orientada a Objetos - Parte 2</a></li>
+<li class="chapter" data-level="9.1" data-path="programação-orientada-a-objetos---parte-1.html"><a href="programação-orientada-a-objetos---parte-1.html#exerc%C3%ADcios-de-programa%C3%A7%C3%A3o-orientada-a-objetos---parte-1"><i class="fa fa-check"></i><b>9.1</b> Exercícios de Programação Orientada a Objetos - Parte 1</a></li>
 </ul></li>
-<li class="chapter" data-level="10" data-path="programação-orientada-a-objetos---parte-2.html"><a href="programação-orientada-a-objetos---parte-2.html"><i class="fa fa-check"></i><b>10</b> Programação Orientada a Objetos - Parte 2</a></li>
+<li class="chapter" data-level="10" data-path="programação-orientada-a-objetos---parte-2.html"><a href="programação-orientada-a-objetos---parte-2.html"><i class="fa fa-check"></i><b>10</b> Programação Orientada a Objetos - Parte 2</a>
+<ul>
+<li class="chapter" data-level="10.1" data-path="programação-orientada-a-objetos---parte-2.html"><a href="programação-orientada-a-objetos---parte-2.html#exerc%C3%ADcios-de-programa%C3%A7%C3%A3o-orientada-a-objetos---parte-2"><i class="fa fa-check"></i><b>10.1</b> Exercícios de Programação Orientada a Objetos - Parte 2</a></li>
+</ul></li>
 <li class="chapter" data-level="11" data-path="programação-orientada-a-eventos---graphical-user-interfaces.html"><a href="programação-orientada-a-eventos---graphical-user-interfaces.html"><i class="fa fa-check"></i><b>11</b> Programação Orientada a Eventos - Graphical User Interfaces</a>
 <ul>
 <li class="chapter" data-level="11.1" data-path="programação-orientada-a-eventos---graphical-user-interfaces.html"><a href="programação-orientada-a-eventos---graphical-user-interfaces.html#exerc%C3%ADcios-de-programa%C3%A7%C3%A3o-orientada-a-eventos---graphical-user-interfaces"><i class="fa fa-check"></i><b>11.1</b> Exercícios de Programação Orientada a Eventos - Graphical User Interfaces</a></li>
@@ -275,9 +322,152 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
             <section class="normal" id="section-">
 <div id="procedimentos-e-funções" class="section level1 hasAnchor" number="5">
 <h1><span class="header-section-number">Aula 5</span> Procedimentos e Funções<a href="procedimentos-e-funções.html#procedimentos-e-fun%C3%A7%C3%B5es" class="anchor-section" aria-label="Anchor link to header"></a></h1>
+<p><img src="05-aula05/media/09-modularizacao_funcoes.jpg" /></p>
+<p>Imagine que você precisa calcular o imposto de renda em vários lugares do seu código. Em vez de repetir a fórmula toda vez, você cria uma “caixinha” com esse cálculo.</p>
+<div id="criação-e-chamada-de-funções" class="section level3 hasAnchor" number="5.0.1">
+<h3><span class="header-section-number">5.0.1</span> Criação e Chamada de Funções<a href="procedimentos-e-funções.html#cria%C3%A7%C3%A3o-e-chamada-de-fun%C3%A7%C3%B5es" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p>Uma <strong>função</strong> é um bloco de código reutilizável que executa uma tarefa específica.</p>
+<p>Criando minha primeira função em python:</p>
+<div class="sourceCode" id="cb74"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb74-1"><a href="procedimentos-e-funções.html#cb74-1" tabindex="-1"></a></span>
+<span id="cb74-2"><a href="procedimentos-e-funções.html#cb74-2" tabindex="-1"></a><span class="co"># Declaração de uma função</span></span>
+<span id="cb74-3"><a href="procedimentos-e-funções.html#cb74-3" tabindex="-1"></a></span>
+<span id="cb74-4"><a href="procedimentos-e-funções.html#cb74-4" tabindex="-1"></a><span class="kw">def</span> nome_da_funcao():</span>
+<span id="cb74-5"><a href="procedimentos-e-funções.html#cb74-5" tabindex="-1"></a>    <span class="co"># bloco de código</span></span>
+<span id="cb74-6"><a href="procedimentos-e-funções.html#cb74-6" tabindex="-1"></a>    <span class="bu">print</span>(<span class="st">&quot;Olá, mundo!&quot;</span>)</span></code></pre></div>
+<p>Utilizando (chamando) a minha primeira função:</p>
+<div class="sourceCode" id="cb75"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb75-1"><a href="procedimentos-e-funções.html#cb75-1" tabindex="-1"></a></span>
+<span id="cb75-2"><a href="procedimentos-e-funções.html#cb75-2" tabindex="-1"></a><span class="co"># Chamando uma função</span></span>
+<span id="cb75-3"><a href="procedimentos-e-funções.html#cb75-3" tabindex="-1"></a></span>
+<span id="cb75-4"><a href="procedimentos-e-funções.html#cb75-4" tabindex="-1"></a>nome_da_funcao()</span></code></pre></div>
+<p>Exemplo completo</p>
+<div class="sourceCode" id="cb76"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb76-1"><a href="procedimentos-e-funções.html#cb76-1" tabindex="-1"></a></span>
+<span id="cb76-2"><a href="procedimentos-e-funções.html#cb76-2" tabindex="-1"></a><span class="co"># Declaração da função &quot;saudação&quot;</span></span>
+<span id="cb76-3"><a href="procedimentos-e-funções.html#cb76-3" tabindex="-1"></a></span>
+<span id="cb76-4"><a href="procedimentos-e-funções.html#cb76-4" tabindex="-1"></a><span class="kw">def</span> saudacao():</span>
+<span id="cb76-5"><a href="procedimentos-e-funções.html#cb76-5" tabindex="-1"></a>    <span class="bu">print</span>(<span class="st">&quot;Bem-vindo ao curso de Python!&quot;</span>)</span>
+<span id="cb76-6"><a href="procedimentos-e-funções.html#cb76-6" tabindex="-1"></a></span>
+<span id="cb76-7"><a href="procedimentos-e-funções.html#cb76-7" tabindex="-1"></a></span>
+<span id="cb76-8"><a href="procedimentos-e-funções.html#cb76-8" tabindex="-1"></a><span class="co"># Executando a função &quot;saudação&quot;</span></span>
+<span id="cb76-9"><a href="procedimentos-e-funções.html#cb76-9" tabindex="-1"></a></span>
+<span id="cb76-10"><a href="procedimentos-e-funções.html#cb76-10" tabindex="-1"></a>saudacao()</span></code></pre></div>
+</div>
+<div id="conceito-de-modularização-do-código" class="section level3 hasAnchor" number="5.0.2">
+<h3><span class="header-section-number">5.0.2</span> Conceito de Modularização do Código<a href="procedimentos-e-funções.html#conceito-de-modulariza%C3%A7%C3%A3o-do-c%C3%B3digo" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p>Modularizar nada mais é do que <strong>dividir o problema em blocos menores (funções)</strong>.</p>
+<p>Quais são as vantagens de se dividir o código blocos</p>
+<ul>
+<li>Código mais organizado</li>
+<li>Reutilização</li>
+<li>Facilidade de manutenção</li>
+<li>Menos erros</li>
+</ul>
+<div id="exemplo-de-código-python-sem-modularização" class="section level4 hasAnchor" number="5.0.2.1">
+<h4><span class="header-section-number">5.0.2.1</span> Exemplo de código python SEM modularização<a href="procedimentos-e-funções.html#exemplo-de-c%C3%B3digo-python-sem-modulariza%C3%A7%C3%A3o" class="anchor-section" aria-label="Anchor link to header"></a></h4>
+<div class="sourceCode" id="cb77"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb77-1"><a href="procedimentos-e-funções.html#cb77-1" tabindex="-1"></a></span>
+<span id="cb77-2"><a href="procedimentos-e-funções.html#cb77-2" tabindex="-1"></a><span class="bu">print</span>(<span class="st">&quot;Digite dois números:&quot;</span>)</span>
+<span id="cb77-3"><a href="procedimentos-e-funções.html#cb77-3" tabindex="-1"></a></span>
+<span id="cb77-4"><a href="procedimentos-e-funções.html#cb77-4" tabindex="-1"></a>a <span class="op">=</span> <span class="bu">int</span>(<span class="bu">input</span>())</span>
+<span id="cb77-5"><a href="procedimentos-e-funções.html#cb77-5" tabindex="-1"></a>b <span class="op">=</span> <span class="bu">int</span>(<span class="bu">input</span>())</span>
+<span id="cb77-6"><a href="procedimentos-e-funções.html#cb77-6" tabindex="-1"></a></span>
+<span id="cb77-7"><a href="procedimentos-e-funções.html#cb77-7" tabindex="-1"></a>soma <span class="op">=</span> a <span class="op">+</span> b</span>
+<span id="cb77-8"><a href="procedimentos-e-funções.html#cb77-8" tabindex="-1"></a></span>
+<span id="cb77-9"><a href="procedimentos-e-funções.html#cb77-9" tabindex="-1"></a><span class="bu">print</span>(<span class="st">&quot;Resultado:&quot;</span>, soma)</span></code></pre></div>
+</div>
+<div id="exemplo-do-mesmo-código-python-com-modularização" class="section level4 hasAnchor" number="5.0.2.2">
+<h4><span class="header-section-number">5.0.2.2</span> Exemplo do mesmo código python COM modularização<a href="procedimentos-e-funções.html#exemplo-do-mesmo-c%C3%B3digo-python-com-modulariza%C3%A7%C3%A3o" class="anchor-section" aria-label="Anchor link to header"></a></h4>
+<div class="sourceCode" id="cb78"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb78-1"><a href="procedimentos-e-funções.html#cb78-1" tabindex="-1"></a></span>
+<span id="cb78-2"><a href="procedimentos-e-funções.html#cb78-2" tabindex="-1"></a><span class="co"># Declaração da função &quot;Ler_numeros()&quot;</span></span>
+<span id="cb78-3"><a href="procedimentos-e-funções.html#cb78-3" tabindex="-1"></a></span>
+<span id="cb78-4"><a href="procedimentos-e-funções.html#cb78-4" tabindex="-1"></a><span class="kw">def</span> ler_numeros():</span>
+<span id="cb78-5"><a href="procedimentos-e-funções.html#cb78-5" tabindex="-1"></a>    a <span class="op">=</span> <span class="bu">int</span>(<span class="bu">input</span>(<span class="st">&quot;Digite o primeiro número: &quot;</span>))</span>
+<span id="cb78-6"><a href="procedimentos-e-funções.html#cb78-6" tabindex="-1"></a>    b <span class="op">=</span> <span class="bu">int</span>(<span class="bu">input</span>(<span class="st">&quot;Digite o segundo número: &quot;</span>))</span>
+<span id="cb78-7"><a href="procedimentos-e-funções.html#cb78-7" tabindex="-1"></a>    <span class="cf">return</span> a, b</span>
+<span id="cb78-8"><a href="procedimentos-e-funções.html#cb78-8" tabindex="-1"></a></span>
+<span id="cb78-9"><a href="procedimentos-e-funções.html#cb78-9" tabindex="-1"></a><span class="co"># Declaração da função &quot;Calcular_soma()&quot;</span></span>
+<span id="cb78-10"><a href="procedimentos-e-funções.html#cb78-10" tabindex="-1"></a></span>
+<span id="cb78-11"><a href="procedimentos-e-funções.html#cb78-11" tabindex="-1"></a><span class="kw">def</span> calcular_soma(a, b):</span>
+<span id="cb78-12"><a href="procedimentos-e-funções.html#cb78-12" tabindex="-1"></a>    <span class="cf">return</span> a <span class="op">+</span> b</span>
+<span id="cb78-13"><a href="procedimentos-e-funções.html#cb78-13" tabindex="-1"></a></span>
+<span id="cb78-14"><a href="procedimentos-e-funções.html#cb78-14" tabindex="-1"></a><span class="co"># Declaração da função &quot;Mostrar_resultado()&quot;</span></span>
+<span id="cb78-15"><a href="procedimentos-e-funções.html#cb78-15" tabindex="-1"></a></span>
+<span id="cb78-16"><a href="procedimentos-e-funções.html#cb78-16" tabindex="-1"></a><span class="kw">def</span> mostrar_resultado(resultado):</span>
+<span id="cb78-17"><a href="procedimentos-e-funções.html#cb78-17" tabindex="-1"></a>    <span class="bu">print</span>(<span class="st">&quot;Resultado:&quot;</span>, resultado)</span>
+<span id="cb78-18"><a href="procedimentos-e-funções.html#cb78-18" tabindex="-1"></a></span>
+<span id="cb78-19"><a href="procedimentos-e-funções.html#cb78-19" tabindex="-1"></a></span>
+<span id="cb78-20"><a href="procedimentos-e-funções.html#cb78-20" tabindex="-1"></a><span class="co"># Executando o programa chamando o nome de cada função</span></span>
+<span id="cb78-21"><a href="procedimentos-e-funções.html#cb78-21" tabindex="-1"></a></span>
+<span id="cb78-22"><a href="procedimentos-e-funções.html#cb78-22" tabindex="-1"></a>a, b <span class="op">=</span> ler_numeros()</span>
+<span id="cb78-23"><a href="procedimentos-e-funções.html#cb78-23" tabindex="-1"></a></span>
+<span id="cb78-24"><a href="procedimentos-e-funções.html#cb78-24" tabindex="-1"></a>resultado <span class="op">=</span> calcular_soma(a, b)</span>
+<span id="cb78-25"><a href="procedimentos-e-funções.html#cb78-25" tabindex="-1"></a></span>
+<span id="cb78-26"><a href="procedimentos-e-funções.html#cb78-26" tabindex="-1"></a>mostrar_resultado(resultado)</span></code></pre></div>
+</div>
+</div>
+<div id="passagem-de-parâmetros-e-valores-de-retorno" class="section level3 hasAnchor" number="5.0.3">
+<h3><span class="header-section-number">5.0.3</span> Passagem de Parâmetros e Valores de Retorno<a href="procedimentos-e-funções.html#passagem-de-par%C3%A2metros-e-valores-de-retorno" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<div id="o-que-são-parâmetros" class="section level4 hasAnchor" number="5.0.3.1">
+<h4><span class="header-section-number">5.0.3.1</span> O que são parâmetros<a href="procedimentos-e-funções.html#o-que-s%C3%A3o-par%C3%A2metros" class="anchor-section" aria-label="Anchor link to header"></a></h4>
+<p>Parâmetros são valores enviados para a função.</p>
+<p>Exemplo:</p>
+<div class="sourceCode" id="cb79"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb79-1"><a href="procedimentos-e-funções.html#cb79-1" tabindex="-1"></a></span>
+<span id="cb79-2"><a href="procedimentos-e-funções.html#cb79-2" tabindex="-1"></a><span class="co"># Declaração da função &quot;saudacao()&quot;</span></span>
+<span id="cb79-3"><a href="procedimentos-e-funções.html#cb79-3" tabindex="-1"></a></span>
+<span id="cb79-4"><a href="procedimentos-e-funções.html#cb79-4" tabindex="-1"></a><span class="kw">def</span> saudacao(parametro1):</span>
+<span id="cb79-5"><a href="procedimentos-e-funções.html#cb79-5" tabindex="-1"></a>    <span class="bu">print</span>(<span class="ss">f&quot;Olá, </span><span class="sc">{</span>parametro1<span class="sc">}</span><span class="ss">!&quot;</span>)</span>
+<span id="cb79-6"><a href="procedimentos-e-funções.html#cb79-6" tabindex="-1"></a></span>
+<span id="cb79-7"><a href="procedimentos-e-funções.html#cb79-7" tabindex="-1"></a></span>
+<span id="cb79-8"><a href="procedimentos-e-funções.html#cb79-8" tabindex="-1"></a><span class="co"># Executando a função &quot;saudacao()&quot;</span></span>
+<span id="cb79-9"><a href="procedimentos-e-funções.html#cb79-9" tabindex="-1"></a></span>
+<span id="cb79-10"><a href="procedimentos-e-funções.html#cb79-10" tabindex="-1"></a>saudacao(<span class="st">&quot;Fulano&quot;</span>)</span></code></pre></div>
+<p>saída:</p>
+<div class="sourceCode" id="cb80"><pre class="sourceCode cmd"><code class="sourceCode dosbat"><span id="cb80-1"><a href="procedimentos-e-funções.html#cb80-1" tabindex="-1"></a>Olá Fulano</span></code></pre></div>
+</div>
+<div id="o-que-são-valores-de-retorno" class="section level4 hasAnchor" number="5.0.3.2">
+<h4><span class="header-section-number">5.0.3.2</span> O que são Valores de Retorno<a href="procedimentos-e-funções.html#o-que-s%C3%A3o-valores-de-retorno" class="anchor-section" aria-label="Anchor link to header"></a></h4>
+<p>Um valor de retorno é o valor devolvido pela função. No python, o resultado é colocado para fora da função utilizando o “comando” <code>return</code>.</p>
+<p>Exemplo:</p>
+<div class="sourceCode" id="cb81"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb81-1"><a href="procedimentos-e-funções.html#cb81-1" tabindex="-1"></a></span>
+<span id="cb81-2"><a href="procedimentos-e-funções.html#cb81-2" tabindex="-1"></a><span class="co"># Declaração da função &quot;soma()&quot;</span></span>
+<span id="cb81-3"><a href="procedimentos-e-funções.html#cb81-3" tabindex="-1"></a></span>
+<span id="cb81-4"><a href="procedimentos-e-funções.html#cb81-4" tabindex="-1"></a><span class="kw">def</span> soma(a, b):</span>
+<span id="cb81-5"><a href="procedimentos-e-funções.html#cb81-5" tabindex="-1"></a>    <span class="cf">return</span> a <span class="op">+</span> b</span>
+<span id="cb81-6"><a href="procedimentos-e-funções.html#cb81-6" tabindex="-1"></a></span>
+<span id="cb81-7"><a href="procedimentos-e-funções.html#cb81-7" tabindex="-1"></a><span class="co"># Executando a função &quot;soma()&quot;</span></span>
+<span id="cb81-8"><a href="procedimentos-e-funções.html#cb81-8" tabindex="-1"></a></span>
+<span id="cb81-9"><a href="procedimentos-e-funções.html#cb81-9" tabindex="-1"></a>resultado <span class="op">=</span> soma(<span class="dv">5</span>, <span class="dv">3</span>)</span>
+<span id="cb81-10"><a href="procedimentos-e-funções.html#cb81-10" tabindex="-1"></a><span class="bu">print</span>(resultado)</span></code></pre></div>
+<p>Saída:</p>
+<div class="sourceCode" id="cb82"><pre class="sourceCode cmd"><code class="sourceCode dosbat"><span id="cb82-1"><a href="procedimentos-e-funções.html#cb82-1" tabindex="-1"></a>8</span></code></pre></div>
+</div>
+<div id="juntando-tudo-múltiplos-parâmetros-e-retorno" class="section level4 hasAnchor" number="5.0.3.3">
+<h4><span class="header-section-number">5.0.3.3</span> Juntando tudo: Múltiplos parâmetros e retorno<a href="procedimentos-e-funções.html#juntando-tudo-m%C3%BAltiplos-par%C3%A2metros-e-retorno" class="anchor-section" aria-label="Anchor link to header"></a></h4>
+<p>O programador criou em python uma função denominada <code>operacoes</code>. Essa função faz soma e multiplicação entre 2 números.</p>
+<p>A função possui duas variáveis de entrada (2 parâmetros). Essa função primeiro soma as duas variáveis de entrada e salva a soma em uma variável de retorno chamada <code>saida_soma</code>; Após essa função multiplica as duas variávies de entrada e salva a multiplicação em uma variável de retorno chamada <code>saida_produto</code>;</p>
+<p>Finalmente, a função devolve o fruto do trabalho interno dela (variáveis saida_soma e saida_produto) através do comando <code>return</code></p>
+<div class="sourceCode" id="cb83"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb83-1"><a href="procedimentos-e-funções.html#cb83-1" tabindex="-1"></a></span>
+<span id="cb83-2"><a href="procedimentos-e-funções.html#cb83-2" tabindex="-1"></a><span class="co"># Declaração de uma função em python</span></span>
+<span id="cb83-3"><a href="procedimentos-e-funções.html#cb83-3" tabindex="-1"></a></span>
+<span id="cb83-4"><a href="procedimentos-e-funções.html#cb83-4" tabindex="-1"></a><span class="kw">def</span> operacoes(parametro1, parametro2):</span>
+<span id="cb83-5"><a href="procedimentos-e-funções.html#cb83-5" tabindex="-1"></a>    </span>
+<span id="cb83-6"><a href="procedimentos-e-funções.html#cb83-6" tabindex="-1"></a>    saida_soma    <span class="op">=</span> parametro1 <span class="op">+</span> parametro2</span>
+<span id="cb83-7"><a href="procedimentos-e-funções.html#cb83-7" tabindex="-1"></a>    saida_produto <span class="op">=</span> parametro1 <span class="op">*</span> parametro2</span>
+<span id="cb83-8"><a href="procedimentos-e-funções.html#cb83-8" tabindex="-1"></a>    <span class="cf">return</span> saida_soma, saida_produto</span>
+<span id="cb83-9"><a href="procedimentos-e-funções.html#cb83-9" tabindex="-1"></a></span>
+<span id="cb83-10"><a href="procedimentos-e-funções.html#cb83-10" tabindex="-1"></a></span>
+<span id="cb83-11"><a href="procedimentos-e-funções.html#cb83-11" tabindex="-1"></a><span class="co"># Inicio do programa , que faz uso da função declarada acima</span></span>
+<span id="cb83-12"><a href="procedimentos-e-funções.html#cb83-12" tabindex="-1"></a></span>
+<span id="cb83-13"><a href="procedimentos-e-funções.html#cb83-13" tabindex="-1"></a>saida1, saida2 <span class="op">=</span> operacoes(<span class="dv">4</span>, <span class="dv">2</span>)</span>
+<span id="cb83-14"><a href="procedimentos-e-funções.html#cb83-14" tabindex="-1"></a></span>
+<span id="cb83-15"><a href="procedimentos-e-funções.html#cb83-15" tabindex="-1"></a><span class="bu">print</span>(<span class="st">&quot;Soma:&quot;</span>, saida1)</span>
+<span id="cb83-16"><a href="procedimentos-e-funções.html#cb83-16" tabindex="-1"></a><span class="bu">print</span>(<span class="st">&quot;Produto:&quot;</span>, saida2)</span></code></pre></div>
+<p>Saída:</p>
+<div class="sourceCode" id="cb84"><pre class="sourceCode cmd"><code class="sourceCode dosbat"><span id="cb84-1"><a href="procedimentos-e-funções.html#cb84-1" tabindex="-1"></a>6</span>
+<span id="cb84-2"><a href="procedimentos-e-funções.html#cb84-2" tabindex="-1"></a>8</span></code></pre></div>
 
-<div id="exercícios-de-listas-e-dicionários" class="section level2 hasAnchor" number="5.1">
-<h2><span class="header-section-number">5.1</span> Exercícios de Listas e Dicionários<a href="procedimentos-e-funções.html#exerc%C3%ADcios-de-listas-e-dicion%C3%A1rios" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+</div>
+</div>
+<div id="exercícios-de-procedimentos-e-funções" class="section level2 hasAnchor" number="5.1">
+<h2><span class="header-section-number">5.1</span> Exercícios de Procedimentos e Funções<a href="procedimentos-e-funções.html#exerc%C3%ADcios-de-procedimentos-e-fun%C3%A7%C3%B5es" class="anchor-section" aria-label="Anchor link to header"></a></h2>
 
 </div>
 </div>
@@ -287,7 +477,7 @@ code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warni
         </div>
       </div>
 <a href="tipos-de-variáveis.html" class="navigation navigation-prev " aria-label="Previous page"><i class="fa fa-angle-left"></i></a>
-<a href="listas-e-dicionários.html" class="navigation navigation-next " aria-label="Next page"><i class="fa fa-angle-right"></i></a>
+<a href="variáveis-compostas-listas-e-dicionários.html" class="navigation navigation-next " aria-label="Next page"><i class="fa fa-angle-right"></i></a>
     </div>
   </div>
 <script src="libs/gitbook-2.6.7/js/app.min.js"></script>
@@ -318,7 +508,7 @@ gitbook.start({
     "size": 2
   },
   "edit": {
-    "link": "https://github.com/miguel7penteado/2026-1sem-ADS-PensamentoLogicoComputacional/edit/main/05-aula05/05-2026-03-25_Procedimentos_e_Funcoes.Rmd",
+    "link": "https://github.com/miguel7penteado/2026-1sem-ADS-PensamentoLogicoComputacional/edit/main/05-2026-03-25_Procedimentos_e_Funcoes.Rmd",
     "text": "Edit"
   },
   "history": {
